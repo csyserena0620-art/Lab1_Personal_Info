@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Simple Table</title>
+</head>
+<body>
+    <h2>Simple Table Before</h2>
+    <form method="post" action="http://www.deitel.com">
+    <table border="1">
+
+
+        <tr>
+        	<td colspan="6" align ="center">
+        	<b>About -- 114306035 </td></b>
+        </tr>
+
+
+        <tr>
+        	<th rowspan="3">
+        	<img src="KID.jpg"
+            width = "200px" height = "165px"/>
+            <td colspan="5">
+            	<label>Name:
+            	<input name="name"type = "text" size = "25"
+            	maxlength="30"><br>
+        	
+        	
+
+        		Gender:
+        		<input type="radio" name="gender" value="male"> Male
+        		<input type="radio" name="gender" value="male"> Female
+        		<input type="radio" name="gender" value="male"> Other
+        		
+        	</td>
+        </tr>
+
+
+        <tr>
+        	<td colspan="1">Country:
+            
+            
+            	<select name="Country">
+            		<option value="Taipei">Taipei</option>
+            		<option value="Tainan">Tainan</option>
+            		<option value="Taichung">Taichung</option>
+            		<option value="Tauyuan">Taoyuan</option>
+            	</select>
+            </td>
+            <td colspan="1">
+
+            	
+            		<label for="birthday">Birthday:</label>
+					<input type="date" id="birthday" name="birthday">
+
+            	
+            </td>
+        </tr>
+
+
+        <tr>
+            <td colspan="5"><label>Email:
+            	<input name="name"type = "text" size = "25"
+            	maxlength="30">
+        	</td>
+        </tr>
+
+
+        <tr>
+        	<td rowspan="2"> Hobby</td>
+        </tr>
+
+
+        <tr>
+        	<td colspan="5">
+        	
+        		<input type="radio" name="Hobby" value="Swimming"> Swimming
+        		<input type="radio" name="Hobby" value="Volleyball"> Volleyball
+        		<input type="radio" name="Hobby" value="Movie"> Movie
+        		<input type="radio" name="Hobby" value="Game"> Game
+        		<input type="radio" name="Hobby" value="sleep"> sleep
+        	
+        	</td>
+        </tr>
+
+
+		<tr>
+        	<td rowspan="2"> Skill</td>
+        </tr>
+
+
+        <tr>
+        	<td colspan="5">
+        	
+        		<input type="checkbox" name="Skill" value="Java">Java
+        		<input type="checkbox" name="Skill" value="HTML">HTML
+        		<input type="checkbox" name="Skill" value="Python">Python
+        		<input type="checkbox" name="Skill" value="Microsoft Office">Microsoft Office
+        		<input type="checkbox" name="Skill" value="Premiere">Premiere
+        	
+        </td>
+        </tr>
+
+
+        <tr>
+        	<td rowspan="2"> Say Something</td>
+        </tr>
+
+
+        <tr>
+        	<td>
+        		<textarea rows="2" cols="50">Say something here...
+        	</textarea>
+        </td>
+        </tr>
+
+
+        <tr>
+        	<td rowspan="2" colspan="5">
+        		
+        			<input type="submit" value="Submit">
+        			<input type="reset" value="Clear">
+        		</form>
+        	</td>
+        </tr>
+
+    </table>
+</body>
+</html>
